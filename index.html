@@ -570,33 +570,34 @@ a.d-fig-open:hover::after, .pj-fig a:hover::after, a.d-fig-open:focus-visible::a
   .tsx1 .tsx-r { grid-template-columns: 30pt minmax(0, 1fr); column-gap: 6pt; padding: 1.5pt 0; font-size: 9.5pt; line-height: 1.55; }
   .tsx1 .tsx-r b { font-size: 8.5pt; line-height: 1.75; }
   .tsx1 .tsx-p { padding-bottom: 3pt; }
-  .tsx-body { display: none !important; }
   .case-cost { margin: 10pt 0 0; break-inside: avoid; }
   .case-cost p { font-size: 10pt; line-height: 1.7; }
 
-  /* 상세까지 펼친 판 */
-  .pdf-full .tsx.tsx1 { break-inside: avoid; }
-  .pdf-full .case + .case { break-before: page !important; padding-top: 0 !important; }
-  .pdf-full #projects, .pdf-full .po + .po, .pdf-full #education { break-before: page !important; }
-  .pdf-full .po { display: block; padding-bottom: 0 !important; margin-bottom: 0 !important; border-bottom: 0 !important; }
-  .pdf-full #projects { margin-bottom: 0 !important; }
-  .pdf-full .po { padding-top: 0 !important; margin-top: 0 !important; }
-  .pdf-full .po .t-head { padding-top: 0 !important; margin-top: 0 !important; }
-  .pdf-full .u-label { margin-top: 8pt; }
-  .pdf-full .pj-fig img { max-height: 70mm; }
-  .pdf-full .tsx.tsx1 > summary { break-after: avoid; break-inside: avoid; }
-  .pdf-full .tsx1 .tsx-r:not(.tsx-p) { display: none; }
-  .pdf-full .tsx1 .tsx-p { padding-bottom: 0; grid-template-columns: minmax(0, 1fr); }
-  .pdf-full .tsx1 .tsx-p b { display: none; }
-  .pdf-full .tsx1 .tsx-p span { font-size: 10.5pt; }
-  .pdf-full .tsx.tsx1 .tsx-body { display: block !important; margin: 0 11pt; padding: 8pt 0 9pt; border-top: 1px solid #e3e5e8; opacity: 1; height: auto; }
-  .pdf-full .tsx1 .tsx-tl { display: block; }
-  .pdf-full .tsx1 .tsx-tl li { padding-left: 14pt; margin: 0 0 8pt; break-inside: avoid; }
-  .pdf-full .tsx1 .tsx-tl li:last-child { margin-bottom: 0; }
-  .pdf-full .tsx1 .tsx-tl li::before { top: 4pt; width: 6pt; height: 6pt; background: #fff; }
-  .pdf-full .tsx1 .tsx-tl li:not(:last-child)::after { left: 2.6pt; top: 12pt; bottom: -9pt; }
-  .pdf-full .tsx1 .tsx-tl b { font-size: 8.5pt; line-height: 1.6; margin: 0 0 1pt; }
-  .pdf-full .tsx1 .tsx-tl p { font-size: 9.5pt; line-height: 1.65; margin: 0 0 3pt; }
+  /* 인쇄는 항상 트러블슈팅 상세까지 펼친 판 */
+  html:not(.no-print) details.tsx::details-content { content-visibility: visible !important; display: block !important; }
+  html:not(.no-print) .tsx-body, html:not(.no-print) .tsx[open] .tsx-body { animation: none !important; opacity: 1 !important; transform: none !important; }
+  html:not(.no-print) .tsx.tsx1 { break-inside: avoid; }
+  html:not(.no-print) .case + .case { break-before: page !important; padding-top: 0 !important; }
+  html:not(.no-print) #projects, html:not(.no-print) .po + .po, html:not(.no-print) #education { break-before: page !important; }
+  html:not(.no-print) .po { display: block; padding-bottom: 0 !important; margin-bottom: 0 !important; border-bottom: 0 !important; }
+  html:not(.no-print) #projects { margin-bottom: 0 !important; }
+  html:not(.no-print) .po { padding-top: 0 !important; margin-top: 0 !important; }
+  html:not(.no-print) .po .t-head { padding-top: 0 !important; margin-top: 0 !important; }
+  html:not(.no-print) .u-label { margin-top: 8pt; }
+  html:not(.no-print) .pj-fig img { max-height: 70mm; }
+  html:not(.no-print) .tsx.tsx1 > summary { break-after: avoid; break-inside: avoid; }
+  html:not(.no-print) .tsx1 .tsx-r:not(.tsx-p) { display: none; }
+  html:not(.no-print) .tsx1 .tsx-p { padding-bottom: 0; grid-template-columns: minmax(0, 1fr); }
+  html:not(.no-print) .tsx1 .tsx-p b { display: none; }
+  html:not(.no-print) .tsx1 .tsx-p span { font-size: 10.5pt; }
+  html:not(.no-print) .tsx.tsx1 .tsx-body { display: block !important; margin: 0 11pt; padding: 8pt 0 9pt; border-top: 1px solid #e3e5e8; opacity: 1; height: auto; }
+  html:not(.no-print) .tsx1 .tsx-tl { display: block; }
+  html:not(.no-print) .tsx1 .tsx-tl li { padding-left: 14pt; margin: 0 0 8pt; break-inside: avoid; }
+  html:not(.no-print) .tsx1 .tsx-tl li:last-child { margin-bottom: 0; }
+  html:not(.no-print) .tsx1 .tsx-tl li::before { top: 4pt; width: 6pt; height: 6pt; background: #fff; }
+  html:not(.no-print) .tsx1 .tsx-tl li:not(:last-child)::after { left: 2.6pt; top: 12pt; bottom: -9pt; }
+  html:not(.no-print) .tsx1 .tsx-tl b { font-size: 8.5pt; line-height: 1.6; margin: 0 0 1pt; }
+  html:not(.no-print) .tsx1 .tsx-tl p { font-size: 9.5pt; line-height: 1.65; margin: 0 0 3pt; }
 
   /* Projects */
   #projects, .u-cards > .u-proj + .u-proj, .po + .po { break-before: auto !important; }
@@ -799,6 +800,6 @@ th.addEventListener('click',()=>{const t=root.dataset.theme==='light'?'dark':'li
 </script>
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="그림 크게 보기"><img id="lb-i" alt=""></div>
 <script>(function(){var lb=document.getElementById('lb'),im=document.getElementById('lb-i');function close(){lb.classList.remove('on');document.body.style.overflow='';}document.addEventListener('click',function(e){var a=e.target.closest('a.d-fig-open, .pj-fig a');if(!a)return;e.preventDefault();var img=a.querySelector('img');im.src=a.getAttribute('href');im.alt=img?img.alt:'';lb.classList.add('on');document.body.style.overflow='hidden';});lb.addEventListener('click',close);document.addEventListener('keydown',function(e){if(e.key==='Escape'&&lb.classList.contains('on'))close();});})();</script>
-<script>(function(){if(/[?&]pdf=full/.test(location.search)){document.documentElement.classList.add('pdf-full');document.querySelectorAll('details.tsx').forEach(function(d){d.open=true;});}if(location.protocol==='file:'){document.querySelectorAll('a.d-fig-open, .pj-fig a').forEach(function(a){a.href='https://keunchangjang.dev/'+a.getAttribute('href');});}})();</script>
+<script>(function(){var root=document.documentElement,opened=[];function full(){if(root.classList.contains('pdf-full'))return;root.classList.add('pdf-full');opened=[];document.querySelectorAll('details.tsx').forEach(function(d){if(!d.open){d.open=true;opened.push(d);}});}function back(){if(/[?&]pdf=full/.test(location.search))return;root.classList.remove('pdf-full');opened.forEach(function(d){d.open=false;});opened=[];}if(/[?&]pdf=full/.test(location.search))full();window.addEventListener('beforeprint',full);window.addEventListener('afterprint',back);if(location.protocol==='file:'){document.querySelectorAll('a.d-fig-open, .pj-fig a').forEach(function(a){a.href='https://keunchangjang.dev/'+a.getAttribute('href');});}})();</script>
 </body>
 </html>
