@@ -134,7 +134,7 @@ a:hover .arrow--out { transform: translate(4px, -2px); }
 /* 인쇄 */
 @media print {
   @page { size: A4; margin: 16mm 14mm; }
-  :root { --bg: #fff; --hi: #111; --fg: #333; --dim: #333; --idle: #999; --link: #222; --ac: #c2410c; --hair: #ddd; --frame: #ccc; color-scheme: light; }
+  :root { --bg: #fff; --hi: #111; --fg: #333; --dim: #333; --idle: #999; --link: #222; --ac: #e0492b; --hair: #ddd; --frame: #ccc; color-scheme: light; }
   body { font-size: 11pt; }
   .page { max-width: none; min-height: 0; padding: 0; }
   .cols { display: block; }
