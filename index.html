@@ -605,7 +605,7 @@ a.d-fig-open:hover::after, .pj-fig a:hover::after, a.d-fig-open:focus-visible::a
   .po:last-child { border-bottom: 0 !important; margin-bottom: 0 !important; padding-bottom: 0 !important; }
   .t-head { padding: 0; margin: 0 0 8pt; break-inside: avoid; break-after: avoid; }
   .t-ext-name { display: none; }
-  .t-ext-url { display: inline; }
+  .t-ext-url { display: inline; } .t-ext { flex-direction: column; align-items: flex-end; gap: 2px; }
   .t-ext a { text-decoration: underline; text-underline-offset: 2pt; }
   .u-label { font-size: 9.5pt; margin: 10pt 0 4pt; break-after: avoid; }
   .u-prose { font-size: 10pt; line-height: 1.7; margin: 0 0 4pt; }
@@ -644,6 +644,7 @@ a.d-fig-open:hover::after, .pj-fig a:hover::after, a.d-fig-open:focus-visible::a
 }
 </style>
 <style>.case-t .case-pj { align-self: center; padding: 1px 8px; border: 1px solid var(--hair); border-radius: 999px; font-size: 12px; font-weight: 600; line-height: 1.5; color: var(--fg); letter-spacing: .02em; } @media print { .case-t .case-pj { font-size: 8pt; border-color: #ccc; } }</style>
+<style id="print-fit">@media print { html:not(.no-print) .hero7-card { margin: 0 0 6pt !important; } html:not(.no-print) .hero7-name { margin-top: 0 !important; } html:not(.no-print) .pj-fig img { max-height: 60mm !important; } html:not(.no-print) #key-work { break-before: page !important; } html:not(.no-print) .t-ext .t-ext-name { display: inline !important; margin-right: 6pt; color: #666; font-weight: 500; } html:not(.no-print) .t-ext a[href*="github.com"] .t-ext-name { display: none !important; } html:not(.no-print) .t-ext a[href*="github.com"] .ic { display: inline-block !important; width: 11pt; height: 11pt; margin-right: 4pt; vertical-align: -1.5pt; } }</style>
 </head>
 <body>
 <svg class="sprite" aria-hidden="true">
@@ -680,7 +681,7 @@ a.d-fig-open:hover::after, .pj-fig a:hover::after, a.d-fig-open:focus-visible::a
       <div class="t-head">
         <img class="r-icon" src="assets/cking-icon.png" width="56" height="56" alt="">
         <span class="t-title"><span class="t-name">Cking<span class="t-ko">크킹</span></span><span class="t-what">크리에이터와 팬을 잇는 이벤트 응모 · 추첨 플랫폼</span></span>
-        <span class="t-when t-stack"><span>2026.09 — 2026.11</span><span>LG U+ 유레카 최종융합프로젝트</span><span>팀 8명, 담당 Infra · DevOps · Backend</span><span>최우수상</span><span class="t-ext"><a href="https://github.com/URECA-Cking" data-short="github.com/URECA-Cking" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg><span class="t-ext-name">GitHub</span><span class="t-ext-url">github.com/URECA-Cking</span></a><a href="https://youtu.be/WEKKLaadHcM" data-short="youtu.be/WEKKLaadHcM" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg><span class="t-ext-name">시연 영상</span><span class="t-ext-url">youtu.be/WEKKLaadHcM</span></a></span></span>
+        <span class="t-when t-stack"><span>2026.09 — 2026.11</span><span>LG U+ 유레카 최종융합프로젝트 · 최우수상</span><span>팀 8명, 담당 Infra · DevOps · Backend</span><span class="t-ext"><a href="https://github.com/URECA-Cking/Cking-BE" data-short="github.com/URECA-Cking/Cking-BE" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg><span class="t-ext-name">Backend</span><span class="t-ext-url">github.com/URECA-Cking/Cking-BE</span></a><a href="https://github.com/URECA-Cking/Cking-Infra" data-short="github.com/URECA-Cking/Cking-Infra" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg><span class="t-ext-name">Infra</span><span class="t-ext-url">github.com/URECA-Cking/Cking-Infra</span></a><a href="https://youtu.be/WEKKLaadHcM" data-short="youtu.be/WEKKLaadHcM" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg><span class="t-ext-name">시연 영상</span><span class="t-ext-url">youtu.be/WEKKLaadHcM</span></a></span></span>
       </div>
       <h4 class="u-label">서비스 소개</h4><p class="u-prose">SNS 곳곳에 흩어진 크리에이터 콘텐츠와 이벤트를 한곳에서 탐색하는 플랫폼입니다. 크리에이터는 전용 공간에서 콘텐츠와 일정을 관리하고 이벤트를 개최하며, 팬은 관심 있는 크리에이터를 도킹(팔로우)하고 미션을 수행해 응모권을 얻어 이벤트에 참여합니다.<br>3일간 베타 서비스를 운영했으며, 116명이 이용했습니다.</p>
       <h4 class="u-label">맡은 역할</h4><p class="u-prose">인프라 · DevOps 및 백엔드 개발을 맡았습니다. AWS 운영 환경을 구축하고 배포 자동화와 모니터링 체계를 만들었으며, 부하 테스트와 장애 주입 테스트로 성능과 장애 대응을 검증했습니다. 백엔드에서는 이미지 업로드 파이프라인을 구축하고, 응모 처리의 성능과 안정성, 데이터 정합성, DB · Redis 장애 대응을 개선했습니다. 베타 서비스 기간에는 사용자 피드백을 바탕으로 기능을 추가하고 오류를 수정해 빠르게 운영에 반영했습니다.</p>
@@ -690,7 +691,7 @@ a.d-fig-open:hover::after, .pj-fig a:hover::after, a.d-fig-open:focus-visible::a
       <div class="t-head">
         <img class="r-icon" src="assets/mocou-icon.png" width="56" height="56" alt="">
         <span class="t-title"><span class="t-name">MOCOU<span class="t-ko">모쿠</span></span><span class="t-what">월요병 직장인을 위한 선착순 커피 쿠폰 서비스</span></span>
-        <span class="t-when t-stack"><span>2026.08 — 2026.09</span><span>LG U+ 유레카 종합프로젝트</span><span>팀 6명, 담당 Team Lead · Backend</span><span class="t-ext"><a href="https://github.com/MO-COU" data-short="github.com/MO-COU" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg><span class="t-ext-name">GitHub</span><span class="t-ext-url">github.com/MO-COU</span></a></span></span>
+        <span class="t-when t-stack"><span>2026.08 — 2026.09</span><span>LG U+ 유레카 종합프로젝트</span><span>팀 6명, 담당 Team Lead · Backend</span><span class="t-ext"><a href="https://github.com/MO-COU/backend" data-short="github.com/MO-COU/backend" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg><span class="t-ext-name">Backend</span><span class="t-ext-url">github.com/MO-COU/backend</span></a><a href="https://github.com/MO-COU/load-test" data-short="github.com/MO-COU/load-test" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg><span class="t-ext-name">Load Test</span><span class="t-ext-url">github.com/MO-COU/load-test</span></a></span></span>
       </div>
       <h4 class="u-label">프로젝트 소개</h4><p class="u-prose">매주 월요일 10시, 월요병 직장인에게 커피 쿠폰을 선착순으로 나눠 주는 서비스를 가정한 프로젝트입니다. 요청이 한꺼번에 몰려도 재고를 초과하거나 중복 발급하지 않고, 발급 완료로 응답한 쿠폰은 빠짐없이 DB에 저장되는 발급 시스템을 개발했습니다.</p>
       <h4 class="u-label">맡은 역할</h4><p class="u-prose">팀장 및 백엔드 개발을 맡았습니다. 여러 발급 방식을 같은 조건에서 비교하는 실험 환경을 만들고 측정하며 발급 구조 설계를 주도했습니다. 또한 발급 데이터의 초과 · 중복 · 유실을 판정하는 정합성 검증기를 개발했습니다.</p>
